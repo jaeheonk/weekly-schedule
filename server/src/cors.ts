@@ -2,8 +2,12 @@ import cors from 'cors';
 
 export const ALLOWED_ORIGINS = [
   'https://jaeheonk.github.io',
+  'https://toon-viewer.grok.me',
+  'https://toon-viewer.vercel.app',
   'http://localhost:5173',
   'http://localhost:4173',
+  'http://localhost:8080',
+  'http://127.0.0.1:8080',
 ];
 
 export function createCorsMiddleware() {
